@@ -8,6 +8,20 @@ Teman kecil di desktop Windows: sepasang mata animasi di bagian atas layar, yang
 
 Di halaman itu, klik file yang berakhiran `setup.exe` (sekitar 3 MB). Untuk Windows 10 dan 11 64-bit.
 
+## Tampilan
+
+Saat tidak dipakai, hanya matanya yang terlihat di bagian atas layar:
+
+<img src="gambar/tertutup.png" alt="Zerva tertutup: dua mata putih di bagian atas layar">
+
+Arahkan pointer ke sana, dan panelnya terbuka:
+
+<img src="gambar/home.png" alt="Halaman Home dengan jam, tanggal, dan cuaca Jakarta">
+
+| Todo List | Kalender | Timer |
+| --- | --- | --- |
+| <img src="gambar/todo.png" alt="Todo List dengan empat tugas, satu sudah selesai"> | <img src="gambar/calendar.png" alt="Kalender bulan Desember dengan acara mendatang"> | <img src="gambar/timer.png" alt="Timer dan stopwatch"> |
+
 ## Isinya
 
 - **Todo List** dengan prioritas, kategori, dan pengingat
