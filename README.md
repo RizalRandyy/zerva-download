@@ -32,7 +32,7 @@ Zerva memerlukan Microsoft Edge WebView2, yang sudah ada di Windows terbaru. Jik
 Tugas, acara kalender, dan file di Shelf tersimpan di komputer Anda dan tidak diunggah. Zerva memakai internet hanya untuk:
 
 - **Cuaca:** nama kota yang Anda cari dan perkiraan lokasinya dikirim ke [Open-Meteo](https://open-meteo.com).
-- **Lirik:** data lagu yang sedang diputar dikirim ke [LRCLIB](https://lrclib.net), jika lirik aktif.
+- **Lirik:** judul lagu dan nama artis dikirim ke [LRCLIB](https://lrclib.net), hanya setelah Anda menyetujuinya.
 
 ## Memperbarui dan menghapus
 
